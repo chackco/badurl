@@ -1,0 +1,1 @@
+app.wetrading.io
